@@ -1,0 +1,23 @@
+HyperConnect Linux Client (UI)
+Independent interoperability research.
+
+This project is not affiliated with, endorsed by, sponsored by, or otherwise
+connected to Xiaomi Inc. or any of its affiliates.
+
+No Xiaomi proprietary binaries, APKs, shared libraries, firmware images,
+signing keys, account credentials, captured traffic, or user data are included
+in this repository. The private protocol backend is not part of this repository.
+
+Reverse engineering, protocol analysis, and interoperability testing may be
+restricted by copyright law, anti-circumvention rules, trade-secret law,
+contracts, or terms of service in your jurisdiction. Nothing in this repository
+is legal advice. Obtain professional counsel before redistributing or using
+this work commercially.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

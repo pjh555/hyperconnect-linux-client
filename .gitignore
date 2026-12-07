@@ -1,0 +1,49 @@
+# local/private backend and protocol artifacts
+client/cast_backend.py
+secrets/
+captures/
+apk/
+phone_libs/
+phone_apk/
+mac-client/
+client-macos/
+reference/
+decompiled/
+received/
+phone_pull/
+dist/
+
+# binaries and captures
+*.apk
+*.dex
+*.jar
+*.so
+*.bin
+*.pcap
+*.pcapng
+*.pem
+*.key
+*.p12
+*.zip
+*.tar.gz
+*.bundle
+
+# runtime state and logs
+*.log
+*.out
+runtime/
+logs/
+capture_tk.bin
+last_peer_sync.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# editor/os
+.idea/
+.vscode/
+.DS_Store
